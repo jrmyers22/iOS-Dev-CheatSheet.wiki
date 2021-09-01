@@ -34,7 +34,7 @@ This sets the app-wide theme to Light.
 ***
 
 ## Navigation View (with Title and Top Right button)
-
+![Screen Shot 2021-08-31 at 10 00 24 PM](https://user-images.githubusercontent.com/17054668/131609902-79b931fe-a19d-4067-bfe1-c768ba393d4e.png)
 ```
 var body: some View {
     NavigationView {

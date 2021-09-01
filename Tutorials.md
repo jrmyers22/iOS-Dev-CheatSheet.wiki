@@ -19,5 +19,13 @@ struct InventoryApp: App {
 }
 ```
 This sets the app-wide theme to Light.
+***
+## Constants for Screen Size
+Device Width:
 
+`UIScreen.main.bounds.width`
+
+Device Height:
+
+`UIScreen.main.bounds.height`
 ***

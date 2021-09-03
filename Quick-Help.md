@@ -1,13 +1,12 @@
 ## Constants for Screen Size
+[Sizes for All Devices](https://developer.apple.com/design/human-interface-guidelines/ios/visual-design/adaptivity-and-layout/)
 Device Width:
 
 `UIScreen.main.bounds.width`
-iPhone 12 Pro: 390
 
 Device Height:
 
 `UIScreen.main.bounds.height`
-iPhone 12 Pro: 844
 
 ***
 

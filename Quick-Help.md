@@ -2,10 +2,12 @@
 Device Width:
 
 `UIScreen.main.bounds.width`
+iPhone 12 Pro: 390
 
 Device Height:
 
 `UIScreen.main.bounds.height`
+iPhone 12 Pro: 844
 
 ***
 
